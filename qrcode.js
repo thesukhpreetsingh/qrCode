@@ -1,6 +1,6 @@
 let qrCode = require("qrcode");
 
-let web = "https://google.com"
+let web = "https://google.com" //  you can add any complex JSON app and you can allow your camera to scan and hit the api with required params.
 
 qrCode.toString(web, {type:"terminal"}, function(err,code){
     console.log(code)
